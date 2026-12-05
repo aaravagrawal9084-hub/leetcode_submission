@@ -15,7 +15,7 @@ class Solution {
             }
         }
         while(st.size()!=0){
-           char bh = (char) st.pop().intValue();
+           char bh = (char)(int)(st.pop());
            sb.append(bh);
         }
         sb.reverse();
