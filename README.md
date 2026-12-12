@@ -96,6 +96,7 @@
 | [0257-binary-tree-paths](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0257-binary-tree-paths) |
 | [0392-is-subsequence](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0402-remove-k-digits) |
 | [0451-sort-characters-by-frequency](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0451-sort-characters-by-frequency) |
 | [0647-palindromic-substrings](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0647-palindromic-substrings) |
 | [0692-top-k-frequent-words](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0692-top-k-frequent-words) |
@@ -301,6 +302,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0011-container-with-most-water) |
+| [0402-remove-k-digits](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0402-remove-k-digits) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0881-boats-to-save-people](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0881-boats-to-save-people) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -375,6 +377,7 @@
 | [0155-min-stack](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0155-min-stack) |
 | [0224-basic-calculator](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0224-basic-calculator) |
 | [0394-decode-string](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0402-remove-k-digits) |
 | [0445-add-two-numbers-ii](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0445-add-two-numbers-ii) |
 | [0456-132-pattern](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0456-132-pattern) |
 | [0503-next-greater-element-ii](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0503-next-greater-element-ii) |
@@ -406,6 +409,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0402-remove-k-digits) |
 | [0456-132-pattern](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0456-132-pattern) |
 | [0503-next-greater-element-ii](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0503-next-greater-element-ii) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0581-shortest-unsorted-continuous-subarray) |
