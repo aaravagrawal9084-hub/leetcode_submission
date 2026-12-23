@@ -1,6 +1,6 @@
 class Solution {
     public int rob(int[] arr) {
-        int[] dp = new int[arr.length];
+        int[] dp = new int[102];
         Arrays.fill(dp,-1);
         int n = arr.length-1;
         if(arr.length==1){
