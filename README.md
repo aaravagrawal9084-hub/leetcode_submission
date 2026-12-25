@@ -11,6 +11,7 @@
 | [0041-first-missing-positive](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0041-first-missing-positive) |
 | [0055-jump-game](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0055-jump-game) |
 | [0059-spiral-matrix-ii](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0059-spiral-matrix-ii) |
+| [0064-minimum-path-sum](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0078-subsets) |
@@ -212,6 +213,7 @@
 | [0022-generate-parentheses](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0022-generate-parentheses) |
 | [0055-jump-game](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0062-unique-paths) |
+| [0064-minimum-path-sum](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0213-house-robber-ii](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0213-house-robber-ii) |
@@ -340,6 +342,7 @@
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0059-spiral-matrix-ii) |
+| [0064-minimum-path-sum](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0073-set-matrix-zeroes) |
 | [0200-number-of-islands](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/aaravagrawal9084-hub/leetcode_submission/tree/master/0240-search-a-2d-matrix-ii) |
